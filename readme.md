@@ -100,6 +100,9 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Codewars](https://www.codewars.com/)
 - [Codingame](https://www.codingame.com/home)
 - [Itch.io](https://itch.io/) - Simple way to find and share indie games online for free.
+- [Curve Rush](https://curverush.run/) - Play a one-button hill runner and find tips on keeping speed through jumps and landings.
+- [FiddleBops](https://fiddlebops.work/) - Try browser rhythm games and explore an independent wiki and beginner mixing guides.
+- [MiSide Game Guide](https://misidegame.net/) - Read about the original MiSide and Mita, and browse related browser horror games.
 
 ## General
 
