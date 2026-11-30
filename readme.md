@@ -167,6 +167,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Scholarpedia](http://www.scholarpedia.org/article/Main_Page) - Peer-reviewed open-access encyclopedia, where knowledge is curated by communities of experts.
 - [Sci-hub](https://scihub.org/)
 - [Six Degrees of Wikipedia](https://www.sixdegreesofwikipedia.com) - Find the shortest navigation paths between any two Wikipedia pages.
+- [ShortDramaBase](https://shortdramabase.com/) - Find, save and track vertical short dramas across ReelShort, DramaBox and other apps.
 - [Skyscanner](https://www.skyscanner.net/) - Global travel search site.
 - [Skytorrents](https://www.skytorrents.in/) - Torrent Tracker.
 - [Snoopsnoo](https://snoopsnoo.com/) - Discover about Reddit Users based on their post history.
