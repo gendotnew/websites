@@ -406,6 +406,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Documentary addict](https://documentaryaddict.com/) - Watch free documentaries.
 - [Letterboxd](https://letterboxd.com)
+- [Seedance AI Video Generator](https://www.seeddance.io/) - Generate AI videos from text or images in the browser with Seedance, Kling, Veo and Wan models, first clip free with no login.
 - [Streamable](https://streamable.com/) - Video sharing.
 - [Thought maybe](https://thoughtmaybe.com/?ref=producthunt) - Online library of films.
 - [Tube replay](http://www.tubereplay.com/) - Watch a [YouTube](https://www.youtube.com) video on a loop without pressing replay.
