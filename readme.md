@@ -274,6 +274,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Music for programming](http://www.musicforprogramming.net/?c=aesthetic)
 - [Music player for reddit](https://reddit.musicplayer.io/)
 - [Rainy mood](http://www.rainymood.com/)
+- [Rebellions Club](https://www.rebellionsclub.com/) - Metal and rock pub in the browser for adults, with official music videos, new releases and band pages.
 - [Soft murmur](http://asoftmurmur.com/)
 - [Soundcloud](https://soundcloud.com/stream) - Music streaming.
 - [Touch pianist](http://touchpianist.com/)
