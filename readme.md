@@ -95,6 +95,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Games
 
+- [Ant Games](https://antgames.ai/) - Free original browser games with no sign-up, no pay-to-win, and nothing to install.
 - [Checkio](https://py.checkio.org/) - Games for coding.
 - [Code combat](https://codecombat.com/) - Programming Game designed for Students.
 - [Codewars](https://www.codewars.com/)
