@@ -365,6 +365,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [10 min mail](https://10minutemail.com/10MinuteMail/index.html?dswid=-4717) - Have a temporary email for 10 minutes.
 - [Asciinema](https://asciinema.org/~nikivi) - Free and open source way to record terminal sessions and share them on the web.
+- [Billsmith](https://billsmith.app/) - Free invoice, estimate and receipt generator with PDF and Word download, plus more than 130 calculators for building trades. No sign-up.
 - [Can I use](http://caniuse.com/) - Use Google Analytics to decide whether users can use a feature in your website.
 - [Carbon](https://carbon.now.sh/) - Create and share beautiful images of your source code.
 - [Cdecl](https://cdecl.org/) - Translate C code to English.
