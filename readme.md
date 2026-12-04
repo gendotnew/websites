@@ -99,6 +99,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Code combat](https://codecombat.com/) - Programming Game designed for Students.
 - [Codewars](https://www.codewars.com/)
 - [Codingame](https://www.codingame.com/home)
+- [Harry Potter House Quiz](https://harrypotterhousequiz.net/) - Answer twelve Hogwarts scenarios in an unofficial house quiz and see the choices behind your result.
 - [Itch.io](https://itch.io/) - Simple way to find and share indie games online for free.
 
 ## General
