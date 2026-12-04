@@ -411,6 +411,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Tube replay](http://www.tubereplay.com/) - Watch a [YouTube](https://www.youtube.com) video on a loop without pressing replay.
 - [Vimeo](https://vimeo.com/) - Free online high quality video sharing.
 - [YouTube](https://www.youtube.com/) - Free Online Video Sharing.
+- [Yovid](https://yovid.ai/) - AI video generator for text-to-video, image-to-video and video-to-video with several models on one credit balance.
 
 ## Wiki
 
