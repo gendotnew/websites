@@ -86,6 +86,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Bitcoin now](https://bitcoin.now.sh/) - See the current Bitcoin price.
 - [Booking](https://www.booking.com/)
+- [DeedArc Bridging Finance Quote](https://deedarc.com/quote/) - Estimate borrowing costs, net proceeds and repayment gaps for UK limited companies considering short-term property finance.
 - [Etsy](https://www.etsy.com/?ref=lgo) - Online Shopping Platform.
 - [Finviz](http://finviz.com/)
 - [Massdrop](https://www.massdrop.com/my-communities) - Community-Driven Commerce.
