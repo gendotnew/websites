@@ -375,6 +375,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Draw.io](https://www.draw.io/) - Online flowchart maker.
 - [Fast fingers](https://10fastfingers.com/typing-test/english) - Online typing test.
 - [Google translate](https://translate.google.com/)
+- [Health Vietnam](https://healthvietnam.com/en/tools) - Free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c), 15-language open health directory, 5 agent skills, and zero-auth Remote MCP server.
 - [Href tools](https://hreftools.com/) - Online web tools to get work done faster.
 - [Javascript event codes](http://keycode.info/) - Press keys to get the JavaScript keycodes.
 - [Js bin](https://jsbin.com/?html,output)
