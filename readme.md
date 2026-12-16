@@ -241,6 +241,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [MIT courses](https://ocw.mit.edu/courses/)
 - [Open culture](http://www.openculture.com/)
 - [Open yale courses](http://oyc.yale.edu/)
+- [Paul's Python Course](https://paulspythoncourse.com) - Free, browser-based Python course where you learn by building 116 projects, from print() to machine learning.
 - [Physics Travel Guide](https://physicstravelguide.com)
 - [Quizlet](https://quizlet.com/latest)
 - [Ray Wenderlich](https://www.raywenderlich.com/)
