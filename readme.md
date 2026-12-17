@@ -99,6 +99,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Code combat](https://codecombat.com/) - Programming Game designed for Students.
 - [Codewars](https://www.codewars.com/)
 - [Codingame](https://www.codingame.com/home)
+- [DleCentral](https://dlecentral.com/) - Curated directory of 100+ free daily dle and browser puzzle games across word, math, geography, trivia, music, and logic.
 - [Itch.io](https://itch.io/) - Simple way to find and share indie games online for free.
 
 ## General
