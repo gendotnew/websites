@@ -376,6 +376,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Fast fingers](https://10fastfingers.com/typing-test/english) - Online typing test.
 - [Google translate](https://translate.google.com/)
 - [Href tools](https://hreftools.com/) - Online web tools to get work done faster.
+- [Japanese Tea Brew Calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator) - Free no-signup Japanese tea brewing ratio calculator and multi-steep timer backed by CC-BY-4.0 brewing, caffeine, and cultivar datasets.
 - [Javascript event codes](http://keycode.info/) - Press keys to get the JavaScript keycodes.
 - [Js bin](https://jsbin.com/?html,output)
 - [Jsfiddle](https://jsfiddle.net)
