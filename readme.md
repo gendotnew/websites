@@ -160,6 +160,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Pinboard (recent)](https://pinboard.in/recent/)
 - [Pinterest](https://nl.pinterest.com/) - Pin online ideas to a central board for later. Navigate to other people's pins as well.
 - [Pocket](https://getpocket.com/a/queue/list/) - Save internet links for later.
+- [Points & Stays](https://pointsandstays.com/) - Verified fine-print audits, true-cost calculator, and open travel datasets for resorts, tourist taxes, airline fees, and card transfer bonuses.
 - [Product hunt](https://www.producthunt.com/)
 - [Project euler](https://projecteuler.net/archives)
 - [Reddit grid](https://redditgrid.com/)
