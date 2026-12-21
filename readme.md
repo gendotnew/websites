@@ -100,6 +100,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Codewars](https://www.codewars.com/)
 - [Codingame](https://www.codingame.com/home)
 - [Itch.io](https://itch.io/) - Simple way to find and share indie games online for free.
+- [Play Dle Games](https://playdlegames.com/play) - Free, no-login daily browser puzzles (12 original games across logic, numbers, trivia, movies, and sports) with a Daily Passport streak and spoiler-free friend challenges.
 
 ## General
 
