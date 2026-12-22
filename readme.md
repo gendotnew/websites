@@ -355,6 +355,8 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Reddit](https://www.reddit.com) - Reddit is a link sharing site with an extremely active comment section.
 - [Twitter](https://twitter.com) - Share messages in 250 characters or less.
 - [Whatsapp](https://web.whatsapp.com/)
+- [Lokha Connect](https://lokhaconnect.com) - Free chat app with email sign-up, group chats, stories and voice and video calls.
+- [Lokha Hub](https://lokhahub.com) - Free social network organised around goals, topic hubs and missions.
 
 ## Startups
 
