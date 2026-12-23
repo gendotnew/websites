@@ -100,6 +100,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Codewars](https://www.codewars.com/)
 - [Codingame](https://www.codingame.com/home)
 - [Itch.io](https://itch.io/) - Simple way to find and share indie games online for free.
+- [PlayFind](https://findasmallgametoplay.com/) - Curated collection of free small browser games, playable instantly with no download or sign-up.
 
 ## General
 
