@@ -358,6 +358,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Startups
 
+- [CodeTrendy](https://codetrendy.com/) - Directory where builders list and discover new startups, dev tools and online products.
 - [Failory](https://failory.com/) - Learn from failed startups.
 - [Indie Hackers](https://www.indiehackers.com/) - Community and stories of successful solo founders.
 
