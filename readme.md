@@ -381,6 +381,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Jsfiddle](https://jsfiddle.net)
 - [JSON placeholder](https://jsonplaceholder.typicode.com/) - Fake Online REST API for Testing and Prototyping.
 - [Know it all](https://know-it-all.io/) - Web list that helps you track what you know and what you don't about web development.
+- [LoadedMath](https://www.loadedmath.com/) - Totals caffeine from tea, coffee and other drinks and estimates how much remains at bedtime.
 - [lpaste](http://lpaste.net) - Pastebin.
 - [Overleaf](https://www.overleaf.com) - Online LaTeX editing.
 - [powerfulwebsites.online](https://powerfulwebsites.online/) - A curated directory of highly useful, viral, and hidden tools across the internet with Quiz and AI-assistant.
