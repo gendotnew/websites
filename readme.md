@@ -242,6 +242,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Open culture](http://www.openculture.com/)
 - [Open yale courses](http://oyc.yale.edu/)
 - [Physics Travel Guide](https://physicstravelguide.com)
+- [Practice Exam Lab](https://practiceexamlab.com/teas-math-practice-test) - Practice ratios, algebra, measurement, and data interpretation with 20 free TEAS math questions and answer explanations.
 - [Quizlet](https://quizlet.com/latest)
 - [Ray Wenderlich](https://www.raywenderlich.com/)
 - [Silicon valley dictionary](http://svdictionary.com/) - Online dictionary targeted at Coders, similar to UrbanDictionary
