@@ -80,6 +80,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Experiments
 
+- [DSH Explore](https://dshapp.ai/) - Try interactive AI experiments in the browser, from flight simulations to miniature cities.
 - [WebGL water](http://madebyevan.com/webgl-water/)
 
 ## Finance
