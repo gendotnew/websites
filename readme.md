@@ -59,6 +59,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Flat UI colours](https://flatuicolors.com/)
 - [UI movement](https://uimovement.com)
+- [File For Freelance](https://freedl.pages.dev/) - Free downloads of design elements, templates, freeware and code (small number of premium items).
 
 ## Development
 
