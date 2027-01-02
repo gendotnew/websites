@@ -99,6 +99,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Code combat](https://codecombat.com/) - Programming Game designed for Students.
 - [Codewars](https://www.codewars.com/)
 - [Codingame](https://www.codingame.com/home)
+- [Eat the Earth Guide](https://www.eattheearthguide.fyi/) - Independent fan guide with a utensil calculator and local cake checklist.
 - [Itch.io](https://itch.io/) - Simple way to find and share indie games online for free.
 
 ## General
